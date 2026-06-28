@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
+    "@clerk/express": "^2.1.31",
     "acorn": "^8.17.0",
     "acorn-jsx": "^5.3.2",
     "ajv": "^6.15.0",
