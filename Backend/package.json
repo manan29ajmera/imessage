@@ -105,10 +105,15 @@
     "zod-validation-error": "^4.0.2"
   },
   "scripts": {
+    "build": "rimraf dist && cpy \"src/**/*\" dist",
     "dev": "nodemon src/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "cpy-cli": "^7.0.0",
+    "rimraf": "^6.1.3"
+  }
 }
